@@ -1,7 +1,7 @@
 {
   "name": "huacai",
   "version": "1.0.0",
-  "description": "花菜管理系统",
+  "description": "宠物医院管理端",
   "author": "花菜",
   "license": "MIT",
   "type": "module",

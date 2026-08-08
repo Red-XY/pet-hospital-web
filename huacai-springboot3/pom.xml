@@ -12,7 +12,7 @@
     <artifactId>huacai</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>huacai-easy</name>
-    <description>花菜管理系统</description>
+    <description>宠物医院管理端</description>
 
     <properties>
         <huacai.version>1.0.0</huacai.version>
